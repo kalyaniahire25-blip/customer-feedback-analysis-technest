@@ -1,0 +1,45 @@
+Customer Feedback – Executive Summary
+Total reviews: 67992
+Sentiment split:
+sentiment  count
+ Positive  49634
+  Neutral  17378
+ Negative    980
+
+Average rating: 4.56
+CSAT (%% rating >=4): 92.0%
+NPS (approx on 1-5 scale): 61
+
+Top Positive Keywords:
+great     22740
+tablet    13632
+good      11433
+love      11213
+use       11093
+easy       9952
+but        9722
+price      8406
+amazon     7940
+kindle     7129
+like       6728
+one        6359
+bought     6222
+fire       5817
+all        5697
+
+Top Negative Keywords:
+batteries       394
+but             348
+tablet          310
+slow            260
+these           235
+amazon          229
+bad             224
+disappointed    201
+bought          180
+get             169
+all             150
+one             149
+it's            140
+buy             135
+use             129
